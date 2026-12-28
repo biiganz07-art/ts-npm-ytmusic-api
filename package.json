@@ -26,6 +26,7 @@
 	},
 	"scripts": {
 		"build": "tsup src/index.ts",
+		"start": "node server.mjs",
 		"typecheck": "tsc --noEmit -p tsconfig.tests.json",
 		"lint": "bun run typecheck && biome check .",
 		"lint:fix": "biome check --write .",
