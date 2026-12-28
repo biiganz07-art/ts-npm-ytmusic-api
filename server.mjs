@@ -1,6 +1,6 @@
 
 import http from "node:http";
-import YTMusic from "./dist/index.js";
+import YTMusic from "./dist/index.mjs";
 
 const music = new YTMusic();
 
